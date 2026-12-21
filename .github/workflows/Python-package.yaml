@@ -25,7 +25,10 @@ jobs:
     - name: Set up Python ${{ matrix.python-version }}
       run: uv venv --python "${{ matrix.python-version }}" .venv
     - name: Install Poetry
-      run: pipx install poetry==2.2.1
+      run: |
+        pipx install poetry==2.2.1
+        # Keep isolated Black builds working on Python 3.8 and 3.9.
+        pipx inject --force poetry 'virtualenv==20.35.4'
     - name: Install dependencies
       run: |
         poetry install -E cli
