@@ -11,7 +11,7 @@
 -->
 <!-- badges: end -->
 
-[MITNC-1.0](LICENSE) applies only to contributions solely owned by Eren Akbiyik. Work by Ulrik Brandes and other contributors, including jointly owned work, remains under the original MIT license. Separately licensed material remains under its own terms. Earlier grants are unaffected.
+[MITNC-1.0](https://github.com/meakbiyik/soccerbars/blob/master/LICENSE) applies only to contributions solely owned by Eren Akbiyik. Work by Ulrik Brandes and other contributors, including jointly owned work, remains under the original MIT license. Separately licensed material remains under its own terms. Earlier grants are unaffected.
 
 Word-sized tallies of association football results using multivariate sparklines based on Gestalt theory (gestaltlines).
 
