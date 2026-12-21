@@ -3,12 +3,15 @@
 # soccerbars <img width="90em" height="24em" src="https://raw.githubusercontent.com/meakbiyik/soccerbars/master/resources/example.png">
 
 <!-- badges: start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![R CMD check](https://github.com/meakbiyik/soccerbars/workflows/R%20CMD%20check/badge.svg)](https://github.com/meakbiyik/soccerbars/actions)
 [![Python package](https://github.com/meakbiyik/soccerbars/workflows/Python%20package/badge.svg)](https://github.com/meakbiyik/soccerbars/actions)
 <!-- To include when the repo becomes public.
 [![Codecov test coverage](https://codecov.io/gh/meakbiyik/soccerbars/branch/master/graph/badge.svg)](https://codecov.io/gh/meakbiyik/soccerbars?branch=master)
 -->
 <!-- badges: end -->
+
+[MITNC-1.0](LICENSE) applies only to contributions solely owned by Eren Akbiyik. Work by Ulrik Brandes and other contributors, including jointly owned work, remains under the original MIT license. Separately licensed material remains under its own terms. Earlier grants are unaffected.
 
 Word-sized tallies of association football results using multivariate sparklines based on Gestalt theory (gestaltlines).
 

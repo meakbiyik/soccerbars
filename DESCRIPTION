@@ -12,7 +12,7 @@ Authors@R:
            email = "eakbiyik@ethz.ch"))
 Description: Word-sized tallies of association football results using 
     multivariate sparklines based on Gestalt theory (gestaltlines).
-License: MIT + file LICENSE
+License: file LICENSE
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
